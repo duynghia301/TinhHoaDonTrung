@@ -64,12 +64,16 @@ input{background:#f2f7ff;border-color:#a9c4e8;color:#18324f;box-shadow:inset 0 1
 input::placeholder{color:#8192a8}input:focus{background:#fff;border-color:#3978bd;outline:3px solid #d5e6fb}
 .settings-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
 .price-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.price-card{background:#f7fafc;border:1px solid var(--line);border-radius:12px;padding:12px}.price-card h3{font-size:17px;margin:0 0 10px;color:var(--green)}
-.history-panel{margin-top:18px}.history-tools{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:12px 0}.history-tools select{font:inherit;padding:11px;border:2px solid var(--line);border-radius:10px;background:#f2f7ff;min-height:48px}.stats-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:14px 0}.stat{background:#f1f7f3;border:1px solid #d5e5da;border-radius:12px;padding:12px}.stat span{display:block;color:var(--muted);font-size:14px}.stat strong{display:block;color:var(--green);font-size:20px;margin-top:4px}.history-table-wrap{overflow-x:auto}.history-table{width:100%;border-collapse:collapse;min-width:570px;font-size:15px}.history-table th,.history-table td{padding:10px 8px;border-bottom:1px solid var(--line);text-align:left}.history-table th{background:#f4f8f5}.history-table td.num,.history-table th.num{text-align:right}.history-detail{padding:8px 0;min-width:180px}.history-line{padding:3px 0}.history-detail strong{display:block;margin-top:6px;color:var(--green)}details summary{color:var(--green);font-weight:700;cursor:pointer}.company-name{font-weight:800;font-size:20px;text-align:center;color:var(--green);margin-bottom:3px}.company-phone{text-align:center;font-size:14px;color:var(--muted);margin-bottom:5px}
+.history-panel{margin-top:18px}.history-tools{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:12px 0}.history-tools select{font:inherit;padding:11px;border:2px solid var(--line);border-radius:10px;background:#f2f7ff;min-height:48px}.stats-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:14px 0}.stat{background:#f1f7f3;border:1px solid #d5e5da;border-radius:12px;padding:12px}.stat span{display:block;color:var(--muted);font-size:14px}.stat strong{display:block;color:var(--green);font-size:20px;margin-top:4px}.history-table-wrap{overflow-x:auto}.history-table{width:100%;border-collapse:collapse;min-width:570px;font-size:15px}.history-table th,.history-table td{padding:10px 8px;border-bottom:1px solid var(--line);text-align:left}.history-table th{background:#f4f8f5}.history-table td.num,.history-table th.num{text-align:right}.history-detail{padding:8px 0;min-width:180px}.profit-positive{color:#176b45;font-weight:800}.profit-negative{color:#b42318;font-weight:800}.profit-unknown{color:#8a6d1d;font-weight:700}.history-line{padding:3px 0}.history-detail strong{display:block;margin-top:6px;color:var(--green)}details summary{color:var(--green);font-weight:700;cursor:pointer}.company-name{font-weight:800;font-size:20px;text-align:center;color:var(--green);margin-bottom:3px}.company-phone{text-align:center;font-size:14px;color:var(--muted);margin-bottom:5px}
 @media(max-width:560px){.settings-grid,.price-grid{grid-template-columns:1fr}.stats-grid{grid-template-columns:1fr}.history-tools>*{width:100%}.stat strong{font-size:19px}}
+
+.history-details{min-width:140px}.history-detail{padding:14px;margin-top:9px;background:linear-gradient(145deg,#f7fbf8,#eef6f0);border:1px solid #d6e7da;border-radius:14px;box-shadow:0 5px 16px #173d2510;min-width:260px}.history-detail-head{display:flex;justify-content:space-between;align-items:center;gap:8px;padding-bottom:11px;margin-bottom:8px;border-bottom:1px solid #d7e5da;color:var(--green);font-weight:800}.history-detail-item{padding:10px 0;border-bottom:1px dashed #d3e1d6}.history-detail-item>div:first-child{display:flex;justify-content:space-between;gap:12px}.history-detail-item>div:first-child span{color:var(--muted);font-size:13px}.history-detail-values{display:flex;justify-content:space-between;gap:12px;margin-top:6px;color:var(--muted);font-size:13px}.history-detail-values b{display:block;color:var(--ink);font-size:14px}.history-totals{background:white;border:1px solid #e1eae3;border-radius:11px;padding:11px;margin-top:12px}.history-totals>div{display:flex;justify-content:space-between;gap:12px;padding:5px 0}.history-totals .net{border-top:1px solid var(--line);margin-top:5px;padding-top:10px;font-size:17px;font-weight:800}.history-summary{display:inline-flex;align-items:center;justify-content:center;padding:9px 12px;background:#eaf5ed;border:1px solid #c9dfd0;border-radius:10px;color:var(--green);font-weight:800;list-style:none;white-space:nowrap}.history-summary::-webkit-details-marker{display:none}.history-period{background:#f7faf8;border:1px solid var(--line);border-radius:15px;padding:14px;margin:12px 0}.history-period h3{margin:0 0 10px;color:var(--green);font-size:19px}.history-period-controls{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.history-period-controls select,.history-period-controls input{flex:1;min-width:150px;font:inherit;padding:10px;border:2px solid #cbdacf;border-radius:10px;background:#fff;min-height:48px}.stats-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:12px 0 2px}.stat{background:#fff;border:1px solid #d5e5da;border-radius:12px;padding:12px}.stat span{display:block;color:var(--muted);font-size:14px}.stat strong{display:block;color:var(--green);font-size:20px;margin-top:4px;overflow-wrap:anywhere}.stat.loss strong{color:#b42318}.profit-positive{color:#176b45;font-weight:800}.profit-negative{color:#b42318;font-weight:800}.profit-unknown{color:#8a6d1d;font-weight:700}
+@media(max-width:560px){.stats-grid{grid-template-columns:1fr}.history-detail{min-width:0}.history-detail-head{align-items:flex-start;flex-direction:column}.history-detail-values{font-size:12px}}
+
 </style>
 </head>
 <body><div class="wrap">
-<header class="top"><h1>HÓA ĐƠN BÁN TRỨNG</h1><p>Dễ sử dụng · Tự tính tiền · In hoặc lưu hóa đơn</p></header>
+<header class="top"><h1>🥚 HÓA ĐƠN BÁN TRỨNG</h1><p>Dễ sử dụng · Tự tính tiền · In hoặc lưu hóa đơn</p></header>
 <div class="topbar no-print"><button class="secondary" id="openSettings" type="button">⚙️ Cài đặt cửa hàng</button></div>
 <section id="settingsPanel" class="panel hidden no-print">
 <div class="settings-head"><h2>⚙️ CÀI ĐẶT CỬA HÀNG</h2><button class="secondary" id="closeSettings" type="button">Đóng cài đặt ✕</button></div>
@@ -102,9 +106,9 @@ input::placeholder{color:#8192a8}input:focus{background:#fff;border-color:#3978b
 <section class="panel preview">
 <h2 class="no-print">Xem trước hóa đơn</h2>
 <div id="invoice" class="receipt">
-<div class="company-name" id="outCompany">CỬA HÀNG BÁN TRỨNG</div><div class="company-phone" id="outPhone"></div><h2>HÓA ĐƠN TRỨNG</h2><div class="sub">Cảm ơn quý khách!</div>
+<div class="company-name" id="outCompany">CỬA HÀNG BÁN TRỨNG</div><div class="company-phone" id="outPhone"></div><h2>HÓA ĐƠN BÁN TRỨNG</h2><div class="sub">Cảm ơn quý khách!</div>
 <div class="customer">Khách hàng: <strong id="outCustomer">Khách lẻ</strong><br><span class="hint" id="outDate"></span></div>
-<table><thead><tr><th>Sản phẩm</th><th>Số lượng</th><th>Đơn giá</th><th>Thành tiền</th></tr></thead><tbody id="outRows"><tr><td colspan="4" style="text-align:center">Chưa có sản phẩm</td></tr></tbody></table>
+<table><thead><tr><th>Sản phẩm</th><th>SL</th><th>Đơn giá</th><th>Thành tiền</th></tr></thead><tbody id="outRows"><tr><td colspan="4" style="text-align:center">Chưa có sản phẩm</td></tr></tbody></table>
 <div class="grand">Tổng cộng: <span id="outTotal">0 đ</span></div>
 <div class="pay"><p><strong>QUÉT MÃ ĐỂ THANH TOÁN</strong></p><img id="outQr" class="hidden" alt="QR thanh toán"><p id="outQrText" class="hint">Chưa có ảnh QR</p></div>
 </div>
@@ -114,7 +118,20 @@ input::placeholder{color:#8192a8}input:focus{background:#fff;border-color:#3978b
 <section class="panel history-panel no-print">
  <div class="settings-head"><h2>🧾 LỊCH SỬ HÓA ĐƠN</h2><button class="secondary" id="toggleHistory" type="button">Xem lịch sử hóa đơn</button></div>
  <div id="historyContent" class="hidden">
-  <div class="history-table-wrap"><table class="history-table"><thead><tr><th>Ngày giờ</th><th>Khách hàng</th><th>Số dòng</th><th class="num">Tổng tiền</th><th>Chi tiết</th><th>Thao tác</th></tr></thead><tbody id="historyRows"><tr><td colspan="6">Chưa có hóa đơn được lưu.</td></tr></tbody></table></div>
+  <section class="history-period">
+   <h3>📊 Tổng lãi / lỗ theo thời gian</h3>
+   <div class="history-period-controls">
+    <select id="periodType" aria-label="Kiểu thống kê"><option value="day">Theo ngày</option><option value="week" selected>Theo tuần</option><option value="month">Theo tháng</option></select>
+    <input id="periodDate" type="date" aria-label="Chọn ngày trong kỳ">
+   </div>
+   <div class="stats-grid">
+    <div class="stat"><span>Tổng tiền bán</span><strong id="periodRevenue">0 đ</strong></div>
+    <div class="stat"><span>Tổng tiền nhập</span><strong id="periodCapital">0 đ</strong></div>
+    <div class="stat" id="periodProfitCard"><span>Tổng lãi / lỗ</span><strong id="periodProfit">0 đ</strong></div>
+   </div>
+   <p class="hint" id="periodNote">Tổng hợp từ các hóa đơn có dữ liệu giá nhập trong kỳ.</p>
+  </section>
+  <div class="history-table-wrap"><table class="history-table"><thead><tr><th>Ngày giờ</th><th>Khách hàng</th><th class="num">Tổng tiền bán</th><th class="num">Lãi / Lỗ</th><th>Chi tiết</th><th>Thao tác</th></tr></thead><tbody id="historyRows"><tr><td colspan="6">Chưa có hóa đơn được lưu.</td></tr></tbody></table></div>
  </div>
 </section></div>
 <script>
@@ -139,7 +156,52 @@ function getCurrentSale(){const lines=entries.filter(e=>e.qty>0).map(e=>({produc
 function saleSignature(s){return JSON.stringify({customer:s.customer,lines:s.lines.map(x=>({product:x.product,qty:x.qty,price:x.price}))})}
 function recordSale(){const sale=getCurrentSale();if(!sale.lines.length){alert('Vui lòng nhập số lượng trước khi lưu hóa đơn.');return false}const signature=saleSignature(sale),now=Date.now();const duplicate=sales.some(x=>saleSignature(x)===signature&&now-new Date(x.date).getTime()<2*60*1000);if(duplicate){alert('Hóa đơn này vừa được lưu rồi. Không lưu trùng để tránh tạo nhiều bản giống nhau.');return false}sales.unshift(sale);try{localStorage.setItem('egg_sales',JSON.stringify(sales));renderHistory();return true}catch{sales.shift();alert('Bộ nhớ trình duyệt đã đầy. Hãy xóa bớt hóa đơn cũ.');return false}}
 function deleteSale(index){if(!Number.isInteger(index)||index<0||index>=sales.length)return;if(!confirm('Bạn có chắc muốn xóa hóa đơn này khỏi lịch sử?'))return;const removed=sales.splice(index,1)[0];try{localStorage.setItem('egg_sales',JSON.stringify(sales));renderHistory()}catch{sales.splice(index,0,removed);alert('Không thể cập nhật lịch sử. Vui lòng thử lại.')}}
-function renderHistory(){const body=document.getElementById('historyRows');if(!sales.length){body.innerHTML='<tr><td colspan="6">Chưa có hóa đơn được lưu.</td></tr>';return;}body.innerHTML=sales.map((x,i)=>{const date=new Date(x.date).toLocaleString('vi-VN');const detail=x.lines.map(line=>`<div class="history-line">${escapeHtml(line.product)} × ${line.qty} — ${money(line.amount)}</div>`).join('');return `<tr><td>${date}</td><td>${escapeHtml(x.customer)}</td><td>${x.lines.length}</td><td class="num">${money(x.revenue)}</td><td><details><summary>Xem</summary><div class="history-detail">${detail}<strong>Tổng cộng: ${money(x.revenue)}</strong></div></details></td><td><button type="button" class="entry-remove" data-delete-sale="${i}" aria-label="Xóa hóa đơn">Xóa</button></td></tr>`}).join('')}
+function renderHistory(){
+ const body=document.getElementById('historyRows');
+ if(!sales.length){body.innerHTML='<tr><td colspan="6">Chưa có hóa đơn được lưu.</td></tr>';renderPeriodSummary();return;}
+ body.innerHTML=sales.map((x,i)=>{
+  const date=new Date(x.date).toLocaleString('vi-VN');
+  const revenue=Number.isFinite(Number(x.revenue))?Number(x.revenue):x.lines.reduce((sum,line)=>sum+(Number(line.amount)||Number(line.qty)*Number(line.price)||0),0);
+  const hasCost=x.lines.every(line=>line.cost!==undefined&&line.cost!==null&&Number.isFinite(Number(line.cost)));
+  const capital=x.lines.reduce((sum,line)=>sum+(Number.isFinite(Number(line.capital))?Number(line.capital):(Number(line.qty)||0)*(Number(line.cost)||0)),0);
+  const profit=revenue-capital;
+  const profitText=hasCost?(profit>=0?'Lãi: ':'Lỗ: ')+money(Math.abs(profit)):'Thiếu giá nhập';
+  const profitClass=hasCost?(profit>=0?'profit-positive':'profit-negative'):'profit-unknown';
+  const detail=x.lines.map(line=>{
+   const amount=Number(line.amount)||((Number(line.qty)||0)*(Number(line.price)||0));
+   const costAmount=Number.isFinite(Number(line.capital))?Number(line.capital):((Number(line.qty)||0)*(Number(line.cost)||0));
+   return `<div class="history-detail-item"><div><strong>${escapeHtml(line.product)}</strong><span>${line.qty} × ${money(Number(line.price)||0)}</span></div><div class="history-detail-values"><span>Tiền bán <b>${money(amount)}</b></span><span>Tiền nhập <b>${money(costAmount)}</b></span></div></div>`;
+  }).join('');
+  return `<tr><td>${date}</td><td>${escapeHtml(x.customer)}</td><td class="num">${money(revenue)}</td><td class="num ${profitClass}">${profitText}</td><td><details class="history-details"><summary class="history-summary">Xem chi tiết</summary><div class="history-detail"><div class="history-detail-head"><span>🧾 Chi tiết hóa đơn</span><span>${escapeHtml(x.customer)}</span></div>${detail}<div class="history-totals"><div><span>Tổng tiền bán</span><b>${money(revenue)}</b></div><div><span>Tổng tiền nhập</span><b>${money(capital)}</b></div><div class="net"><span>${hasCost?(profit>=0?'Lãi':'Lỗ'):'Lãi / lỗ'}</span><b class="${profitClass}">${hasCost?money(Math.abs(profit)):'Chưa đủ dữ liệu'}</b></div></div></div></details></td><td><button type="button" class="entry-remove" data-delete-sale="${i}" aria-label="Xóa hóa đơn">Xóa</button></td></tr>`;
+ }).join('');
+ renderPeriodSummary();
+}
+function periodBounds(type,dateValue){
+ const d=dateValue?new Date(dateValue+'T12:00:00'):new Date();
+ const start=new Date(d.getFullYear(),d.getMonth(),d.getDate());
+ let end=new Date(start);
+ if(type==='day'){end.setDate(start.getDate()+1)}
+ else if(type==='week'){const day=(start.getDay()+6)%7;start.setDate(start.getDate()-day);end=new Date(start);end.setDate(start.getDate()+7)}
+ else {start.setDate(1);end.setMonth(start.getMonth()+1)}
+ return {start,end};
+}
+function renderPeriodSummary(){
+ const type=document.getElementById('periodType');const dateInput=document.getElementById('periodDate');
+ if(!type||!dateInput)return;
+ if(!dateInput.value)dateInput.value=new Date().toISOString().slice(0,10);
+ const {start,end}=periodBounds(type.value,dateInput.value);
+ const inPeriod=sales.filter(s=>{const d=new Date(s.date);return d>=start&&d<end});
+ const valid=inPeriod.filter(s=>Array.isArray(s.lines)&&s.lines.every(line=>line.cost!==undefined&&line.cost!==null&&Number.isFinite(Number(line.cost))));
+ const revenue=valid.reduce((sum,s)=>sum+(Number(s.revenue)||s.lines.reduce((a,l)=>a+(Number(l.amount)||Number(l.qty)*Number(l.price)||0),0)),0);
+ const capital=valid.reduce((sum,s)=>sum+(Number(s.capital)||s.lines.reduce((a,l)=>a+(Number(l.capital)||Number(l.qty)*Number(l.cost)||0),0)),0);
+ const profit=revenue-capital;
+ document.getElementById('periodRevenue').textContent=money(revenue);
+ document.getElementById('periodCapital').textContent=money(capital);
+ const pc=document.getElementById('periodProfitCard');pc.classList.toggle('loss',profit<0);
+ const pp=document.getElementById('periodProfit');pp.textContent=(profit<0?'−':'')+money(Math.abs(profit));pp.style.color=profit<0?'#b42318':'#176b45';
+ const fmt=d=>d.toLocaleDateString('vi-VN');
+ document.getElementById('periodNote').textContent=`Kỳ ${fmt(start)} – ${fmt(new Date(end.getTime()-86400000))}: ${valid.length}/${inPeriod.length} hóa đơn đủ dữ liệu giá nhập được tính. Hóa đơn thiếu giá nhập không được cộng vào lãi/lỗ.`;
+}
 function escapeHtml(v){return String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 function showQr(){let a=document.getElementById('qrPreview'),b=document.getElementById('outQr'),empty=document.getElementById('qrEmpty'),txt=document.getElementById('outQrText');if(qr){a.src=qr;a.classList.remove('hidden');b.src=qr;b.classList.remove('hidden');empty.classList.add('hidden');txt.classList.add('hidden')}else{a.classList.add('hidden');b.classList.add('hidden');empty.classList.remove('hidden');txt.classList.remove('hidden')}}
 document.getElementById('customer').addEventListener('input',update);
@@ -155,6 +217,7 @@ document.getElementById('companyName').value=shop.name||'';document.getElementBy
 document.getElementById('companyName').addEventListener('change',saveShop);document.getElementById('companyPhone').addEventListener('change',saveShop);
 document.getElementById('historyRows').addEventListener('click',e=>{const btn=e.target.closest('[data-delete-sale]');if(btn)deleteSale(Number(btn.dataset.deleteSale))});
 document.getElementById('toggleHistory').onclick=()=>{const panel=document.getElementById('historyContent');panel.classList.toggle('hidden');document.getElementById('toggleHistory').textContent=panel.classList.contains('hidden')?'Xem lịch sử hóa đơn':'Ẩn lịch sử hóa đơn';renderHistory()};
+document.getElementById('periodType').addEventListener('change',renderPeriodSummary);document.getElementById('periodDate').addEventListener('change',renderPeriodSummary);
 
 document.getElementById('outDate').textContent='Ngày: '+new Date().toLocaleDateString('vi-VN');renderInputs();showQr();renderHistory();
 
