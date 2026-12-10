@@ -75,25 +75,7 @@ input::placeholder{color:#8192a8}input:focus{background:#fff;border-color:#3978b
 <body><div class="wrap">
 <header class="top"><h1>HÓA ĐƠN BÁN TRỨNG</h1><p>Dễ sử dụng · Tự tính tiền · Tạo hóa đơn</p></header>
 <div class="topbar no-print"><button class="secondary" id="openSettings" type="button">⚙️ Cài đặt cửa hàng</button></div>
-<section id="settingsPanel" class="panel hidden no-print">
-<div class="settings-head"><h2>⚙️ CÀI ĐẶT CỬA HÀNG</h2><button class="secondary" id="closeSettings" type="button">Đóng cài đặt ✕</button></div>
-<p class="hint">Thông tin cửa hàng, giá bán, giá nhập và QR được lưu tự động trên thiết bị này.</p>
-<h2>1. Thông tin cửa hàng</h2>
-<div class="settings-grid">
- <div class="field"><label for="companyName">Tên công ty / cửa hàng</label><input id="companyName" type="text" placeholder="Tên công ty hoặc cửa hàng"></div>
- <div class="field"><label for="companyPhone">Số điện thoại liên hệ</label><input id="companyPhone" type="tel" inputmode="tel" placeholder="Số điện thoại"></div>
-</div>
-<hr style="border:0;border-top:1px solid var(--line);margin:18px 0">
-<h2>2. Giá bán và giá nhập</h2><p class="hint">Giá bán dùng để tính tiền khách. Giá nhập là giá vốn dùng để ước tính lãi/lỗ.</p><div id="prices" class="price-grid"></div>
-<hr style="border:0;border-top:1px solid var(--line);margin:22px 0">
-<h2>3. Ảnh QR nhận tiền</h2><div class="qrbox"><label for="qrUpload">Chọn ảnh QR từ điện thoại hoặc máy tính</label><input id="qrUpload" type="file" accept="image/*"><img id="qrPreview" class="hidden" alt="QR nhận tiền"><div id="qrEmpty" class="hint">Chưa tải ảnh QR lên</div><button class="danger" id="removeQr" type="button">Xóa ảnh QR</button></div>
-<p class="hint">Ảnh QR được lưu trong trình duyệt trên thiết bị này. QR tĩnh có thể yêu cầu khách tự nhập số tiền.</p>
-<hr style="border:0;border-top:1px solid var(--line);margin:22px 0">
-<h2>4. Cài ứng dụng trên điện thoại</h2>
-<p class="hint">Cài ứng dụng để mở từ màn hình chính như app thông thường. Cần mở ứng dụng bằng đường dẫn HTTPS đã được đăng tải lên website.</p>
-<button class="primary" id="installApp" type="button">⬇️ Cài đặt ứng dụng</button>
-<p class="hint" id="installHelp">Nếu không xuất hiện cửa sổ cài đặt, hãy mở menu Chia sẻ hoặc dấu ba chấm của trình duyệt và chọn “Thêm vào màn hình chính” hoặc “Cài đặt ứng dụng”.</p>
-</section>
+
 <div class="layout">
 <section class="panel editor">
 <h2>1. Nhập thông tin bán hàng</h2>
@@ -133,7 +115,27 @@ input::placeholder{color:#8192a8}input:focus{background:#fff;border-color:#3978b
   </section>
   <div class="history-table-wrap"><table class="history-table"><thead><tr><th>Ngày giờ</th><th>Khách hàng</th><th class="num">Tổng tiền bán</th><th class="num">Lãi / Lỗ</th><th>Chi tiết</th><th>Thao tác</th></tr></thead><tbody id="historyRows"><tr><td colspan="6">Chưa có hóa đơn được lưu.</td></tr></tbody></table></div>
  </div>
-</section></div>
+</section>
+<section id="settingsPanel" class="panel hidden no-print">
+<div class="settings-head"><h2>⚙️ CÀI ĐẶT CỬA HÀNG</h2><button class="secondary" id="closeSettings" type="button">Đóng cài đặt ✕</button></div>
+<p class="hint">Thông tin cửa hàng, giá bán, giá nhập và QR được lưu tự động trên thiết bị này.</p>
+<h2>1. Thông tin cửa hàng</h2>
+<div class="settings-grid">
+ <div class="field"><label for="companyName">Tên công ty / cửa hàng</label><input id="companyName" type="text" placeholder="Tên công ty hoặc cửa hàng"></div>
+ <div class="field"><label for="companyPhone">Số điện thoại liên hệ</label><input id="companyPhone" type="tel" inputmode="tel" placeholder="Số điện thoại"></div>
+</div>
+<hr style="border:0;border-top:1px solid var(--line);margin:18px 0">
+<h2>2. Giá bán và giá nhập</h2><p class="hint">Giá bán dùng để tính tiền khách. Giá nhập là giá vốn dùng để ước tính lãi/lỗ.</p><div id="prices" class="price-grid"></div>
+<hr style="border:0;border-top:1px solid var(--line);margin:22px 0">
+<h2>3. Ảnh QR nhận tiền</h2><div class="qrbox"><label for="qrUpload">Chọn ảnh QR từ điện thoại hoặc máy tính</label><input id="qrUpload" type="file" accept="image/*"><img id="qrPreview" class="hidden" alt="QR nhận tiền"><div id="qrEmpty" class="hint">Chưa tải ảnh QR lên</div><button class="danger" id="removeQr" type="button">Xóa ảnh QR</button></div>
+<p class="hint">Ảnh QR được lưu trong trình duyệt trên thiết bị này. QR tĩnh có thể yêu cầu khách tự nhập số tiền.</p>
+<hr style="border:0;border-top:1px solid var(--line);margin:22px 0">
+<h2>4. Cài ứng dụng trên điện thoại</h2>
+<p class="hint">Cài ứng dụng để mở từ màn hình chính như app thông thường. Cần mở ứng dụng bằng đường dẫn HTTPS đã được đăng tải lên website.</p>
+<button class="primary" id="installApp" type="button">⬇️ Cài đặt ứng dụng</button>
+<p class="hint" id="installHelp">Nếu không xuất hiện cửa sổ cài đặt, hãy mở menu Chia sẻ hoặc dấu ba chấm của trình duyệt và chọn “Thêm vào màn hình chính” hoặc “Cài đặt ứng dụng”.</p>
+</section>
+</div>
 <script>
 const products=['Trứng gà ta','Trứng gà đỏ','Trứng cút','Trứng vịt','Trứng vịt lộn'];
 const defaults=[3000,2800,800,3500,5000];
