@@ -4,7 +4,7 @@
   "short_name": "Hóa đơn trứng",
   "description": "Ứng dụng nhập và lưu hóa đơn bán trứng",
   "lang": "vi",
-  "start_url": "./hoa-don-ban-trung.html",
+  "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
   "background_color": "#f4f7f4",
