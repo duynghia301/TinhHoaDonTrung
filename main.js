@@ -95,4 +95,3 @@ document.getElementById('installApp').addEventListener('click',async()=>{
  alert(isIOS?'Trên iPhone/iPad: mở bằng Safari → chạm nút Chia sẻ → chọn “Thêm vào MH chính” → chạm Thêm.':'Trên Android: mở bằng Chrome → chạm dấu ⋮ → chọn “Cài đặt ứng dụng” hoặc “Thêm vào màn hình chính”. Nếu không thấy lựa chọn này, hãy kiểm tra website đã dùng HTTPS và có đủ các tệp đi kèm chưa.');
 });
 if('serviceWorker' in navigator && /^https?:$/.test(location.protocol))window.addEventListener('load',()=>navigator.serviceWorker.register('./sw.js').catch(()=>{}));
-<script src="https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js"></script>
